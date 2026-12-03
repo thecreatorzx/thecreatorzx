@@ -1,6 +1,6 @@
 # Hi, I'm Mohd Saad 👋
 
-I'm a **Full-Stack Developer** and final-year B.Tech CSE student at Galgotias University (graduating Sept 2026). Previously a **Research Engineer Intern at LG Soft India**, where I worked on V2X automotive middleware — and won 🥇 **1st place at the LGSI Technova Hackathon** (₹2,00,000 prize). Now open to **full-time roles** in backend engineering, full-stack development, or AI-driven products.
+I'm a **Full-Stack Developer** and a 2026 B.Tech CSE graduate of Galgotias University. I'm currently a **Full Stack Intern at GoComet**, working on its shipment workflow product in Ruby on Rails, Grape, PostgreSQL, MongoDB and React. Before that I was a **Research Intern at LG Soft India**, working on V2X automotive middleware, where our team won 🥇 **1st place at the LGSI Technova Hackathon** (₹2,00,000 prize). Open to **full-time roles** in backend engineering, full-stack development, or AI-driven products.
 
 I build things that are fast, secure, and maintainable — security-first auth, real-time systems, and production-quality architecture.
 
@@ -22,17 +22,23 @@ I build things that are fast, secure, and maintainable — security-first auth, 
 | Area | Technologies |
 |---|---|
 | **Frontend** | React 18, TypeScript, TailwindCSS, HTML/CSS, Vite |
-| **Backend** | Node.js, Express, Flask, REST APIs, WebSockets, JWT Auth |
-| **Databases** | PostgreSQL, SQLite, MySQL, Prisma ORM |
+| **Backend** | Node.js, Express, Ruby on Rails, Grape, FastAPI, Flask, REST APIs, WebSockets, Sidekiq, JWT Auth |
+| **Databases** | PostgreSQL, MongoDB, Redis, SQLite, MySQL, Prisma ORM |
 | **AI / ML** | TensorFlow 2.10, Scikit-Learn, LLM Integration |
-| **Languages** | JavaScript, TypeScript, Python, C++17 |
+| **Languages** | JavaScript, TypeScript, Python, Ruby, C++17 |
 | **Tools** | Git, Postman, VSCode, Arduino IDE |
 
 ---
 
 ## 💼 Experience
 
-**Research Engineer Intern — LG Soft India** *(Jul 2025 – Jan 2026)*
+**Full Stack Intern — GoComet, Bengaluru** *(May 2026 – Present)*
+- Cut p95 latency of the workflow editor's save API by **41%** (median by 55%) by profiling each phase on production data and removing a settings lookup repeated for every workflow step
+- Root-caused a client-reported crash where browser auto-translate broke React's DOM updates, and hardened the rest of the module against it
+- Added role-based access control to internal admin endpoints and group-level authorization for dashboard users
+- Closed 15 tickets in Rails and Grape: configurable notification email subjects, port sync for air shipments, container and product tables in reports
+
+**Research Intern — LG Soft India** *(Jul 2025 – Feb 2026)*
 - Developed and enhanced the **V2X Manager middleware interface**, bridging LG's automotive stack with V2X-enabled vehicle systems (DSRC & C-V2X standards — China, USA, EU)
 - Designed and tested **real-time V2I data exchange pipelines** for connected vehicle communication workflows
 - 🥇 **1st place, LGSI Technova Hackathon** — ₹2,00,000 prize with a team of 8 engineers
@@ -43,6 +49,21 @@ I build things that are fast, secure, and maintainable — security-first auth, 
 
 ### ⭐ Production-Quality
 
+**[GolfCharity](https://github.com/thecreatorzx/golf-charity-platform)** — Subscription platform for golf scores, monthly prize draws and charity giving · [Live Demo ↗](https://golf-charity-platform-sigma-black.vercel.app)
+- **Razorpay** monthly and yearly plans; a plan activates only after the server verifies the payment signature
+- Draw engine with random or score-weighted picks, a 40/35/25 prize split across 5, 4 and 3 matches, and jackpot carry-over, all in one database transaction
+- `React` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `Razorpay`
+
+**[CuraLink](https://github.com/thecreatorzx/CuraLink)** — Medical research assistant on a local LLM
+- Pulls **230 papers per query** from PubMed and OpenAlex in parallel, plus clinical trials, and summarises them with **Ollama** as structured JSON
+- LLM query expansion, de-duplication and weighted ranking; MongoDB cache with a 24-hour TTL that follow-up questions skip
+- `React` `Node.js` `FastAPI` `MongoDB` `Ollama`
+
+**[AscendRFQ](https://github.com/thecreatorzx/AscendRFQ)** — Real-time reverse auction platform
+- Live bidding under British auction rules with **Socket.io** rank updates; closing time extends on late bids, capped by a forced close time
+- 10-table PostgreSQL schema with indexed ranking; JWT in HTTP-only cookies with role and resource checks
+- `React` `Node.js` `PostgreSQL` `Prisma` `Socket.io`
+
 **[TaskManager](https://github.com/thecreatorzx/taskManager)** — Full-stack task management app with security-first architecture
 - JWT auth stored in **httpOnly cookies** (XSS-safe), **bcrypt** password hashing, **Prisma ORM + PostgreSQL** for SQL injection prevention
 - Every security decision documented in the README
@@ -51,7 +72,7 @@ I build things that are fast, secure, and maintainable — security-first auth, 
 **[Stock Price Tracker](https://github.com/thecreatorzx/stock-tracker)** — Real-time stock visualiser · [Live Demo ↗](https://stockpricetrackerapp.netlify.app/)
 - **SQLite caching layer + debounced refresh** reduced API calls by **50%** while maintaining live UI responsiveness
 - Interactive charts, watchlists, historical views — deployed on Netlify
-- `React 18` `Flask 2.2` `SQLite` `Python 3.10` `Alpha Vantage API`
+- `React 18` `Flask` `SQLite` `APScheduler` `Twelve Data API`
 
 **[Real-Time Chat App](https://github.com/thecreatorzx/ChatUsingWebsockets)** — WebSocket-powered live chat
 - **Persistent bidirectional TCP connections** — real-time event-driven architecture beyond standard HTTP
@@ -87,8 +108,8 @@ I build things that are fast, secure, and maintainable — security-first auth, 
 
 - 🥇 **1st Place, LGSI Technova Hackathon** (Jul 2025) — ₹2,00,000 prize, team of 8
 - 🏆 **Smart India Hackathon Grand Finalist** (Dec 2024) — Hardware Edition, KIET Ghaziabad, top 5% of 200+ teams
-- 🎓 **CGPA 8.51** — Galgotias University, B.Tech CSE
-- 💻 **250+ LeetCode problems** solved
+- 🎓 **CGPA 8.11** — Galgotias University, B.Tech CSE (2026)
+- 💻 **290+ LeetCode problems** solved
 - 🥇 **High School Topper** — 96.8%, Academic Excellence Award
 
 ---
@@ -102,7 +123,7 @@ I build things that are fast, secure, and maintainable — security-first auth, 
 
 ## 📫 Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-7C6FFF?style=flat&logo=firefox&logoColor=white)](https://myportfolio-mohdsaad.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-7C6FFF?style=flat&logo=firefox&logoColor=white)](https://itsmyportfolioapp.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/webdevmsaad)
 [![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/the0brand0ambassador/)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:saad.mohd.dev@gmail.com)
